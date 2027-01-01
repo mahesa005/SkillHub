@@ -1,11 +1,11 @@
 ---
 name: lofi-presentation
-description: Use when creating or revising lo-fi slides for a pitch deck, seminar, or any other presentation, in a dense, calm style where the argument flows from slide to slide.
+description: Use when creating or revising lo-fi slides for a pitch deck, seminar, or any other presentation, in a dense, calm style, or when turning a lo-fi deck into a finished design with a style preset such as Soft navy.
 ---
 
 # Dense, flowing lo-fi presentations
 
-This skill is for lo-fi slides: the content, story, and layout are already worked out, but there is no decoration yet. The default output is an editable PowerPoint file.
+This skill is for lo-fi slides: the content, story, and layout are already worked out, but there is no decoration yet. The default output is an editable PowerPoint file. When the lo-fi deck is approved and needs a finished look, apply a style preset (section 13).
 
 Rules without a tag come from the owner of this style, so do not break them. **[suggestion]** marks one way of applying a rule, which you may replace when the content needs a different form. If the user asks for something different, their latest request wins.
 
@@ -327,3 +327,20 @@ Final check:
 - [ ] The form changes between slides, but the style stays one family
 - [ ] Numbers, terms, and definitions match their sources
 - [ ] Slides the user did not mention have not changed
+
+## 13. Style presets
+
+A preset turns an approved lo-fi deck into a finished design. The lo-fi deck is the skeleton: a preset changes only color, line, and shape. Text, type sizes, and positions stay as they are.
+
+| Preset | Look | Files |
+|---|---|---|
+| Soft navy | flat and minimal, white background, soft navy, thin containers, pale fills that always have a border | [styles/soft-navy/STYLE.md](styles/soft-navy/STYLE.md) |
+
+How to use one:
+
+1. Finish the content and layout as lo-fi first, using sections 1 to 12.
+2. Apply a preset when the user names it or asks for the finished design. If there is more than one preset and they have not chosen, ask which one.
+3. Read its `STYLE.md` and follow it. Where it differs from sections 5, 6, or 10, the preset wins. Everything else still applies.
+4. Work on a copy and keep the lo-fi version until the user approves the result.
+
+To add a preset, create `styles/<name>/` with its own `STYLE.md`, examples, and script, then add a row to the table.
